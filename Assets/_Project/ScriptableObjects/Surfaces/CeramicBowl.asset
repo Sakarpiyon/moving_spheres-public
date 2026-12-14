@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: acdc22b42f524ec40a43d7b101e8b6c2, type: 3}
+  m_Name: CeramicBowl
+  m_EditorClassIdentifier: Assembly-CSharp::MovingShpheres.Surfaces.SurfaceDefinition
+  id: ceramic_bowl
+  localizationKey: surface.ceramic_bowl
+  prefab: {fileID: 5931557709496966428, guid: cd41e8e7cf4db2e488fc4ae8e33cdf10, type: 3}
+  physicsMaterial: {fileID: 13400000, guid: 7b25e2d28afe9344d88460a82206a493, type: 2}
+  visualMaterial: {fileID: 2100000, guid: 72ca8537eebea96468ac1f9cd86e909d, type: 2}
+  audioProfile: {fileID: 0}
+  unlockState: 0

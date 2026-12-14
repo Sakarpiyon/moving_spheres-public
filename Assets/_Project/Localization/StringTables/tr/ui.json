@@ -1,0 +1,16 @@
+{
+  "app.title": "Moving Shpheres",
+  "menu.start": "Başla",
+  "menu.settings": "Ayarlar",
+  "menu.store": "Mağaza",
+  "experience.reset": "Sıfırla",
+  "experience.mode": "Mod",
+  "debug.speed": "Hız",
+  "debug.angular_velocity": "Açısal Hız",
+  "debug.mass": "Kütle",
+  "settings.language": "Dil",
+  "settings.sound": "Ses",
+  "settings.haptics": "Titreşim",
+  "about.text": "Moving Shpheres rahatlatıcı bir fizik deneyimidir.",
+  "privacy.text": "MVP aşamasında gereksiz izin, reklam veya backend kullanılmaz."
+}

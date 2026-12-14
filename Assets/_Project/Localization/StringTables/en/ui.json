@@ -1,0 +1,16 @@
+{
+  "app.title": "Moving Shpheres",
+  "menu.start": "Start",
+  "menu.settings": "Settings",
+  "menu.store": "Store",
+  "experience.reset": "Reset",
+  "experience.mode": "Mode",
+  "debug.speed": "Speed",
+  "debug.angular_velocity": "Angular Velocity",
+  "debug.mass": "Mass",
+  "settings.language": "Language",
+  "settings.sound": "Sound",
+  "settings.haptics": "Haptics",
+  "about.text": "Moving Shpheres is a calming physics experience.",
+  "privacy.text": "The MVP does not use unnecessary permissions, ads, or backend services."
+}

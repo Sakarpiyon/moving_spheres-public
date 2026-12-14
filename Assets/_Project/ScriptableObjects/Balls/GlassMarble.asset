@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4761ae571fa9c5a4facae129e0677a71, type: 3}
+  m_Name: GlassMarble
+  m_EditorClassIdentifier: Assembly-CSharp::MovingShpheres.Balls.BallDefinition
+  id: glass_marble
+  localizationKey: ball.glass_marble
+  prefab: {fileID: 8733174280123723711, guid: 21ad0e6ba4e8dc7488116409b68b52f8, type: 3}
+  unlockState: 0
+  physicsProfile: {fileID: 11400000, guid: 388ee052a5532614ea10b74c26fa3994, type: 2}
+  audioProfile: {fileID: 0}
+  hapticProfile: {fileID: 0}
